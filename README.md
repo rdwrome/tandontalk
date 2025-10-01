@@ -1,4 +1,6 @@
 
+# [this is where this outline lives on the internet](https://github.com/rdwrome/tandontalk)
+
 # [improvising electronic musician, educator, and labor organizer](https://racheldevorah.studio/about/)
 
 ## always
@@ -17,12 +19,13 @@
 	
 #### queens
 - horn performance at QC/CUNY
-	- (no computer!)
-	- Musicians' Union/ Local 802 in curricula
+	- worked in library with [MS DOS system](https://en.wikipedia.org/wiki/MS-DOS)
+	- no personal computer!
+	- Musicians' Union/ Local 802 in curricula...
 	- [The Hub](https://acousmata.com/post/893801464/martian-folk-music) here at NYU in 2006!
 	
 #### oakland
-- Amoeba; improvising on horn with nowave, sludge
+- Amoeba; improvising on horn with nowave, sludge bands
 - Aid/ad hoc ASL translator in a day program for DHH Adults with Intellectual Disabilities for state of California in Bay Area
 	- Public Libraries Are Everything
 	- DHH friends
@@ -40,7 +43,7 @@
 #### brooklyn
 - NYPL 
 	- Music Librarian at Midtown/SNFL
-	- First union job
+	- First union job!
 	
 #### charlottesville, virginia/paris
 - Critical Gender and Disabilities Studies with [Elizabeth Barnes](https://philosophy.virginia.edu/elizabeth-barnes)
@@ -59,8 +62,8 @@
 - UEC, VP of union
 - Intro to Programming, SuperCollider, LiveCoding, occasionally Modular Synthesis
 - FOSS only
-- BLV SC
-- lc ethos:
+- BLV itp
+- lc curriculum:
 	- Luthier/developer/backend, performer/musician/frontend roles blurred/blended = Distributed Agency
 	- Anti-hierarchical
 	- Relatively low barriers to access (FOSS technologies)
@@ -93,10 +96,13 @@
 - [Forbes](https://forbesgraham.bandcamp.com/album/the-tech-that-comes-next)
 - [Isabella](https://www.youtube.com/watch?v=LcTUVwVDfzg&embeds_referring_euri=https%3A%2F%2Fracheldevorah.studio%2F&source_ve_path=Mjg2NjY)
 - [livecodera](https://annaxambo.me/pub/Champlin_et_al_2023_livecodera_community_report.pdf) (2022-present)
+
 #### solo
 - Inspired by [Kaffe Matthews](https://www.youtube.com/watch?v=Cebghkgarj0) and [Wobbly/Negativland](https://www.youtube.com/watch?v=7Yx4pl2xlks)
 - material assemblage as creative practice
 - improvise against the collected archive 
+
+#### NOISE
 
 
 ### [rilf (2024)](https://archive.org/details/devorahrilfliveataes)
@@ -110,6 +116,7 @@
 	- 'GrimesAI'/Claire Boucher
 
 ## future seasons
+- teaching: BLV SC
 - text: LiveCodera as digital echo of Oliverosian text scores
 - sound: [lc labor songs inspired by Hazel Dickens](https://en.wikipedia.org/wiki/Hazel_Dickens)
 
