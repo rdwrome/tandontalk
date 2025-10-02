@@ -59,6 +59,7 @@
 
 #### berklee
 - schillinger & accessibility
+- [Chi Gook Kim](https://college.berklee.edu/people/chi-gook-kim)
 - UEC, VP of union
 - Intro to Programming, SuperCollider, LiveCoding, occasionally Modular Synthesis
 - FOSS only
@@ -103,6 +104,9 @@
 - improvise against the collected archive 
 
 #### NOISE
+- [landscape stereofield](https://www.landscape.fm/stereofield)
+- [peter blasser fyrall](https://ciat-lonbarde.net/ciat-lonbarde/fyrall/paperz/fyrall/index.html)
+- [microDEC](http://wiki.openmusiclabs.com/wiki/MICrODEC)
 
 
 ### [rilf (2024)](https://archive.org/details/devorahrilfliveataes)
