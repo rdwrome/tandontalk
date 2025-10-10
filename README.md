@@ -122,5 +122,5 @@
 ## future seasons
 - teaching: BLV SC
 - text: LiveCodera as digital echo of Oliverosian text scores
-- sound: [lc labor songs inspired by Hazel Dickens](https://en.wikipedia.org/wiki/Hazel_Dickens)
+- sound: [lc labor songs inspired by Hazel Dickens about NLRB under Trump](https://en.wikipedia.org/wiki/Hazel_Dickens)
 
